@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Proyecto</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Orbitron', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #0f172a, #020617);
+      color: #e5e7eb;
+      min-height: 100vh;
+    }
+
+    /* NAVBAR */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: rgba(0,0,0,0.4);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #7c3aed;
+    }
+
+    nav h1 {
+      color: #f43f5e;
+      text-shadow: 0 0 10px #f43f5e;
+    }
+
+    nav a {
+      color: #a5b4fc;
+      text-decoration: none;
+      margin-left: 20px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #22d3ee;
+      text-shadow: 0 0 8px #22d3ee;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      color: #22c55e;
+      text-shadow: 0 0 15px #22c55e;
+    }
+
+    .hero p {
+      margin-top: 20px;
+      max-width: 600px;
+      margin-inline: auto;
+      color: #cbd5f5;
+    }
+
+    .btn {
+      margin-top: 40px;
+      padding: 15px 40px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(45deg, #7c3aed, #22d3ee);
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 0 20px #7c3aed;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px #22d3ee;
+    }
+
+    /* CARDS */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      padding: 60px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 30px;
+      transition: 0.3s;
+      box-shadow: 0 0 15px rgba(124,58,237,0.3);
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 30px rgba(34,211,238,0.6);
+    }
+
+    .card h3 {
+      color: #f472b6;
+      margin-bottom: 15px;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #7c3aed;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <h1>MiniWeb</h1>
+    <div>
+      <a href="#">Inicio</a>
+      <a href="#">Proyecto</a>
+      <a href="#">Contacto</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h2>Proyecto Pequeño</h2>
+    <p>
+      Página HTML de un solo archivo, moderna, rápida y sin frameworks.
+      Ideal para prácticas o entregas sencillas.
+    </p>
+    <button class="btn">Explorar</button>
+  </section>
+
+  <section class="cards">
+    <div class="card">
+      <h3>Diseño</h3>
+      <p>Estilo oscuro con efectos neón y animaciones suaves.</p>
+    </div>
+
+    <div class="card">
+      <h3>Simplicidad</h3>
+      <p>Un solo archivo, fácil de editar y entender.</p>
+    </div>
+
+    <div class="card">
+      <h3>Responsive</h3>
+      <p>Se adapta automáticamente a cualquier pantalla.</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 · Proyecto HTML Simple
+  </footer>
+
+</body>
+</html>
